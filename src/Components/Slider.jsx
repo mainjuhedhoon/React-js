@@ -1,45 +1,54 @@
-import Carousel from 'react-bootstrap/Carousel';
-
-function UncontrolledExample() {
+function Slider() {
   return (
-    <Carousel>
-      <Carousel.Item>
-        <img
-          className="d-block w-100"
-          src="https://img.freepik.com/free-photo/grilled-cheeseburger-sesame-bun-with-fresh-toppings-generative-ai_188544-12325.jpg"
-          alt="First slide"
-        />
-        <Carousel.Caption>
-          <h3>First slide label</h3>
-          <p>Nulla vitae elit libero...</p>
-        </Carousel.Caption>
-      </Carousel.Item>
+    <div id="carouselExample" className="carousel slide" data-bs-ride="carousel">
+      
+      {/* Indicators */}
+      <div className="carousel-indicators">
+        <button data-bs-target="#carouselExample" data-bs-slide-to="0" className="active"></button>
+        <button data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+        <button data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+      </div>
 
-      <Carousel.Item>
-        <img
-          className="d-block w-100"
-          src="https://images01.nicepagecdn.com/page/74/62/website-template-preview-74620.jpg "
-          alt="Second slide"
-        />
-        <Carousel.Caption>
-          <h3>Second slide label</h3>
-          <p>Lorem ipsum dolor sit amet...</p>
-        </Carousel.Caption>
-      </Carousel.Item>
+      {/* Slides */}
+      <div className="carousel-inner">
+        
+        <div className="carousel-item active">
+          <img src="https://picsum.photos/1200/400?1" className="d-block w-100" alt="1" />
+          <div className="carousel-caption">
+            <h3>Welcome</h3>
+            <p>This is my website</p>
+          </div>
+        </div>
 
-      <Carousel.Item>
-        <img
-          className="d-block w-100"
-          src="https://img.freepik.com/premium-photo/savory-seasoned-french-fries-presentation-best-fast-food-french-fries-image-photography_1020697-129396.jpg?w=2000"
-          alt="Third slide"
-        />
-        <Carousel.Caption>
-          <h3>Third slide label</h3>
-          <p>Praesent commodo cursus magna...</p>
-        </Carousel.Caption>
-      </Carousel.Item>
-    </Carousel>
+        <div className="carousel-item">
+          <img src="https://picsum.photos/1200/400?2" className="d-block w-100" alt="2" />
+          <div className="carousel-caption">
+            <h3>My Work</h3>
+            <p>Check my projects</p>
+          </div>
+        </div>
+
+        <div className="carousel-item">
+          <img src="https://picsum.photos/1200/400?3" className="d-block w-100" alt="3" />
+          <div className="carousel-caption">
+            <h3>Contact Me</h3>
+            <p>Let's connect</p>
+          </div>
+        </div>
+
+      </div>
+
+      {/* Controls */}
+      <button className="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span className="carousel-control-prev-icon"></span>
+      </button>
+
+      <button className="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span className="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
   );
 }
 
-export default UncontrolledExample;
+export default Slider;

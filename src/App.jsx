@@ -1,15 +1,18 @@
-import Header from "./Components/Header";
-import Slider from "./Components/Slider";
-import Footer from "./Components/Footer";
-
+import Header from "./components/Header";
+import Slider from "./components/Slider";
+import Work from "./components/Work";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div>
+    <>
       <Header />
-      <Slider/>
-      <Footer/>
-    </div>
+      <Slider />
+      <Work />
+      <Contact />
+      <Footer />
+    </>
   );
 }
 
